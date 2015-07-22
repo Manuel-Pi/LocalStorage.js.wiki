@@ -8,7 +8,7 @@ Little wrapper to avoid adding stringify and parse method on each store call.
 
 Save the value at the specified key. value is stringified before saving.
 
-Exemple :
+_Exemple :_
 
 `localStorage.save('foo', {foo: bar});`
 
@@ -24,9 +24,9 @@ Exemple :
 
 Get the value stored at the specified key. value is parsed to get javascript objects.
 
-Exemple :
+_Exemple :_
 
-localStorage.save('foo', {foo: bar});
+`localStorage.save('foo', {foo: bar});
 
 console.log(localStorage.get('foo'));
 
@@ -34,4 +34,4 @@ console.log(localStorage.get('foo'));
 {
   foo: bar
 }
-*/
+*/`
