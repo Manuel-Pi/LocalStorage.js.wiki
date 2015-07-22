@@ -10,7 +10,7 @@ Save the value at the specified key. value is stringified before saving.
 
 _Exemple :_
 
-`localStorage.save('foo', {foo: bar});
+localStorage.save('foo', {foo: bar});
 
 console.log(localStorage.get('foo'));
 
@@ -18,7 +18,7 @@ console.log(localStorage.get('foo'));
 {
   foo: bar
 }
-*/`
+*/
 
 ### get(key)
 
