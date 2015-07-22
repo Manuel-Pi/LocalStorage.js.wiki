@@ -10,15 +10,15 @@ Save the value at the specified key. value is stringified before saving.
 
 _Exemple :_
 
-localStorage.save('foo', {foo: bar});
+	localStorage.save('foo', {foo: bar});
 
-console.log(localStorage.get('foo'));
+	console.log(localStorage.get('foo'));
 
-/* Console outpout
-{
-  foo: bar
-}
-*/
+	/* Console outpout
+	{
+	  foo: bar
+	}
+	*/
 
 ### get(key)
 
@@ -26,12 +26,12 @@ Get the value stored at the specified key. value is parsed to get javascript obj
 
 _Exemple :_
 
-`localStorage.save('foo', {foo: bar});
+	localStorage.save('foo', {foo: bar});
 
-console.log(localStorage.get('foo'));
+	console.log(localStorage.get('foo'));
 
-/* Console outpout
-{
-  foo: bar
-}
-*/`
+	/* Console outpout
+	{
+	  foo: bar
+	}
+	*/
