@@ -1,6 +1,6 @@
 # LocalStorage.js
 
-A simple wrapper for localStorage API.
+Little wrapper to avoid adding stringify and parse method on each store call.
 
 ## functions
 
