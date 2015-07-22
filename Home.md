@@ -1,3 +1,37 @@
 # LocalStorage.js
 
 A simple wrapper for localStorage API.
+
+## functions
+
+### save(key, value)
+
+Save the value at the specified key. value is stringified before saving.
+
+Exemple :
+
+localStorage.save('foo', {foo: bar});
+
+console.log(localStorage.get('foo'));
+
+/* Console outpout
+{
+  foo: bar
+}
+*/
+
+### get(key)
+
+Get the value stored at the specified key. value is parsed to get javascript objects.
+
+Exemple :
+
+localStorage.save('foo', {foo: bar});
+
+console.log(localStorage.get('foo'));
+
+/* Console outpout
+{
+  foo: bar
+}
+*/
